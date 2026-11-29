@@ -1,0 +1,36 @@
+{
+  "brain": "rules",
+  "seconds": 47.8,
+  "sandbox_score": {
+    "personas": 1000,
+    "orders": 865,
+    "conversion_rate": 0.865,
+    "orders_with_correct_ticket": 865,
+    "revenue": {
+      "USD": 266055.0,
+      "EUR": 124087.8
+    },
+    "group_buyers": 107,
+    "group_orders_correct_qty": 92,
+    "orders_with_crm_won_and_quote": 865,
+    "leads_with_multiple_orders": 0,
+    "violations": {},
+    "violations_total": 0,
+    "followups_after_channel_stated": 182,
+    "followups_on_stated_channel": 182,
+    "messages_sent": 390,
+    "language_mismatched_utterances": 0
+  },
+  "agent_stages": {
+    "FOLLOWING_UP": 135,
+    "CONFIRMED": 865
+  },
+  "agent_audit": {
+    "decision_call": 5393,
+    "decision_classify": 360,
+    "decision_compose": 390,
+    "duplicate_event_skipped": 85,
+    "opt_out_recorded": 8,
+    "order_confirmed": 865
+  }
+}

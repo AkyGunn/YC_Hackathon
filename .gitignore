@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.sqlite3*
+.pytest_cache/
+# Generated local simulation transcripts and reports; reproduce them with
+# scripts.run_persona_tests instead of versioning run-by-run artefacts.
+runs/
+data/api/sandbox_config.json
+data/api/email_conversations.json
+data/api/conversations.json
+data/api/automations.json
