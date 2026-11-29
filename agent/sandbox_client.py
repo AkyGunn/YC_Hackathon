@@ -120,8 +120,10 @@ class SandboxClient:
             error = None
             if not r.ok:
                 if isinstance(r.body, dict):
-                    error = ((r.body.get("error") or {}).get("code")
-                             or r.body.get("detail") or r.body.get("message"))
+                    raw_error = r.body.get("error")
+                    error = ((raw_error.get("code") or raw_error.get("message"))
+                             if isinstance(raw_error, dict) else raw_error)
+                    error = error or r.body.get("detail") or r.body.get("message")
                 elif isinstance(r.body, str):
                     error = r.body[:160]
             checks.append({"path": path, "status": r.status, "ok": r.ok,
